@@ -1,0 +1,43 @@
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Go
+backend/loanledger
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work
+
+# Node
+node_modules/
+.nuxt/
+.output/
+dist/
+.nitro/
+.cache/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
